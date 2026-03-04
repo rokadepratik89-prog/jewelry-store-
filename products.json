@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Earrings PinkGraceful Earrings & Studs",
+    "id": "MSH-KDN-PNK-001",
+    "price": 132.0,
+    "category": "general",
+    "image": "https://i.postimg.cc/FF2X4dLq/Earrings-Pink-2.png"
+  },
+  {
+    "name": "Silver-Tone Bridal AD Necklace Set",
+    "id": "NS-AD-SILVER-001",
+    "price": 103.2,
+    "category": "general",
+    "image": "https://i.postimg.cc/Rhws9Frt/Neclase-Set-5.png"
+  },
+  {
+    "name": "Kundan Earrings & Maang Tikka Set for Women",
+    "id": "SET-KDN-WHT-001",
+    "price": 155.0,
+    "category": "general",
+    "image": "https://i.postimg.cc/KvDK32x4/Earings-White-2.png"
+  },
+  {
+    "name": "New Design Premium Quality bow Pendant Chain || Girls Locket || Girls necklace chain || chain for girls || women nechlace chain || pendant chain || Trendy necklace chain",
+    "id": "PND-SLV-BTF-002",
+    "price": 50.0,
+    "category": "general",
+    "image": "https://i.postimg.cc/k4KFRpj3/Pendant-Butt-2.png"
+  },
+  {
+    "name": "Pearl Pendant",
+    "id": "MSH-PND-PEARL-02",
+    "price": 50.0,
+    "category": "general",
+    "image": "https://i.postimg.cc/HxwXk7Lh/Pendant-Pearl-Final.png"
+  },
+  {
+    "name": "Silver-Plated Pearl Pendant Necklace Set for Women | Stainless Steel Chain Teardrop Design | Matching Pearl Stud Earrings",
+    "id": "MSH-PND-PEARL-03",
+    "price": 50.0,
+    "category": "general",
+    "image": "https://i.postimg.cc/1RKDx62P/Pendant-round-3.png"
+  },
+  {
+    "name": "Silver Plated Heart Pearl Pendant Necklace with Matching Pearl Stud Earrings for Women & Girls",
+    "id": "MSH-PND-HRT-04",
+    "price": 50.0,
+    "category": "general",
+    "image": "https://i.postimg.cc/GtpfPR6w/Pendant-heart-3.png"
+  },
+  {
+    "name": "New Design Premium Quality Pearl Pendant Chain || Girls Locket || Girls necklace chain || chain for girls || women nechlace chain || pendant chain || Trendy necklace chain",
+    "id": "MSH-PND-HAND-05",
+    "price": 50.0,
+    "category": "general",
+    "image": "https://i.postimg.cc/022D9jqR/Pendant-hand-2.png"
+  },
+  {
+    "name": "Rose Gold Cubic Zirconia Adjustable Bracelet for Women",
+    "id": "MSH-BRC-ROSEGOLD-02",
+    "price": 70.0,
+    "category": "general",
+    "image": "https://i.postimg.cc/wvQRp8WP/Brecelete-2.png"
+  },
+  {
+    "name": "Rings (Combo of 2)",
+    "id": "MSH-AD-RING-001",
+    "price": 80.0,
+    "category": "general",
+    "image": "https://i.postimg.cc/LX2hvQ9p/White-ring-3.png / https://i.postimg.cc/TYwLZsrx/Pink-Ring-2.png"
+  }
+]
